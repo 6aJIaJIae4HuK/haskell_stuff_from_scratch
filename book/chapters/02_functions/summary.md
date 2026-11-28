@@ -1,1 +1,2 @@
-- [2.1. Способы определить функцию](01_ways_to_define_function.md)
+- [2.1. Способы определить выражение](01_ways_to_define_function.md)
+- [2.2. Способы определить функцию](02_ways_to_define_function.md)
