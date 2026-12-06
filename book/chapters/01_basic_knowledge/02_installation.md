@@ -6,7 +6,7 @@
 
 Её можно использовать для построчного выполнения кода. Введите в командную строку `ghci`. Ожидается, что вы увидите что-то в духе:
 
-```shell
+```
 GHCi, version 9.10.3: https://www.haskell.org/ghc/  :? for help
 ghci> 
 ```
@@ -19,7 +19,7 @@ ghci>
 
 Убедитесь, что `isLengthEven ""` выведет `True`. Можете проверить и то, что `incorrectFunction s = (isLengthEven s) + 2` не получится выполнить.
 
-```shell
+```
 ghci> incorrectFunction s = (isLengthEven s) + 2 
 <interactive>:23:40: error: [GHC-39999]
     * Could not deduce `Num Bool' arising from a use of `+'
@@ -36,7 +36,7 @@ ghci> incorrectFunction s = (isLengthEven s) + 2
 
 Проверим работу функции sumFromOneTo в ghci:
 
-```shell
+```
 ghci> sumFromOneTo 0 = 0
 ghci> sumFromOneTo i = sumFromOneTo (i - 1) + i
 ghci> sumFromOneTo 5
@@ -51,7 +51,7 @@ ghci> sumFromOneTo 5
 
 От ошибки можно избавиться использованием многострочных команд.
 
-```shell
+```
 ghci> :{
 ghci| <line1>
 ghci| <line2>
@@ -61,7 +61,7 @@ ghci> :}
 
 Строки объединяются в единую команду, которую можно выполнить. Можно проверить:
 
-```shell
+```
 ghci> :{
 ghci| sumFromOneTo 0 = 0
 ghci| sumFromOneTo i = sumFromOneTo (i - 1) + i

@@ -62,14 +62,14 @@ sumFromOneTo 4
 
 Можно проверить в ghci:
 
-```shell
+```
 ghci> if 2 == 2 then "Hello" else "Hi"
 "Hello"
 ```
 
 Аналогично, если проверяем неравенство, то:
 
-```shell
+```
 ghci> if 2 /= 2 then "Hello" else "Hi"
 "Hi"
 ```
@@ -135,7 +135,7 @@ solveLinearEquation a b = case a of
 
 #### let-in
 
-```shell
+```
 let
   <definition1>
   <definition2>
@@ -146,7 +146,7 @@ in
 
 Вводятся локальные определения `<definitionX>`, а `<expr>` - выражение, в котором могут использоваться введённые определения.
 
-```shell
+```
 ghci> :{
 ghci| let
 ghci|   a = 2
@@ -159,7 +159,7 @@ ghci| :}
 
 Можно ссылаться как на определения, данные ранее (причем определение в let перекрывает определение вне его), так и на определения внутри:
 
-```shell
+```
 ghci> x = 2
 ghci> :{
 ghci| let 
