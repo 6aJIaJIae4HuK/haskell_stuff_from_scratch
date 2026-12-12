@@ -1,3 +1,4 @@
 - [2.1. Способы определить выражение](01_ways_to_define_expression.md)
 - [2.2. Способы определить функцию](02_ways_to_define_function.md)
-- [2.3. Частичное применение](03_partial_function.md)
+- [2.3. Частичное применение](03_partial.md)
+- [2.4. Функции высшего порядка](04_higher_order.md)

@@ -7,4 +7,5 @@
 - [Глава 2. Углубляемся в функции](02_functions/summary.md)
   - [2.1. Способы определить выражение](02_functions/01_ways_to_define_expression.md)
   - [2.2. Способы определить функцию](02_functions/02_ways_to_define_function.md)
-  - [2.3. Каррирование](02_functions/03_carry.md)
+  - [2.3. Частичное применение](02_functions/03_partial.md)
+  - [2.4. Функции высшего порядка](02_functions/04_higher_order.md)
