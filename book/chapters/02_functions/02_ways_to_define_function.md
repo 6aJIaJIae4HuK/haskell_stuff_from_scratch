@@ -24,7 +24,7 @@ sumFromOneTo i = sumFromOneTo (i - 1) + i
 
 ```haskell
 sumFromOneTo n
-  | n == 0 = 0
+  | n <= 0 = 0
   | True   = n + (sumFromOneTo (n - 1))
 ```
 
@@ -32,7 +32,7 @@ sumFromOneTo n
 
 ```haskell
 sumFromOneTo n
-  | n == 0    = 0
+  | n <= 0    = 0
   | otherwise = n + (sumFromOneTo (n - 1))
 ```
 
@@ -40,7 +40,7 @@ sumFromOneTo n
 
 $$
 sumFromOneTo(n) = \begin{cases}
-0 & \text{if } n = 0 \\
+0 & \text{if } n <= 0 \\
 n + sumFromOneTo(n - 1) & \text{otherwise}
 \end{cases}
 $$
@@ -213,7 +213,7 @@ r `cylinderSurfaceArea` h =
 Не самый практичный пример. Вот чуть более осмысленный:
 
 ```haskell
-first `distTo` second = ...  -- Само определение не показываю, поскольку пока не разобраны инструменты для реализации
+first `distTo` second = ...  -- Само определение не показываю, поскольку пока не разобраны инструменты для реализации такой функции
 ```
 
 Так можно определить функцию расстояния между двумя точками. В определении должно быть $\sqrt{(first_x - second_x)^2 + (first_y - second_y)^2}$ в переводе на Haskell.

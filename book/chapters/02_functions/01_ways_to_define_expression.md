@@ -87,6 +87,12 @@ customMax a b = if a > b then a else b
 sumFromOneTo n = if n == 0 then 0 else sumFromOneTo(n - 1) + n
 ```
 
+Как читатель мог догадаться, при отрицательных `n` будет бесконечная рекурсия. Сделаем функцию более безопасной:
+
+```haskell
+sumFromOneTo n = if n <= 0 then 0 else sumFromOneTo(n - 1) + n
+```
+
 #### case-of
 
 Позволяет делать более сложные ветвления.
